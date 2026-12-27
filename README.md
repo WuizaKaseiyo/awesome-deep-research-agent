@@ -369,6 +369,7 @@ If you find this work helpful, please cite our paper:
 + **[Perplexity Deep Research](https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research) (Feb.2025)
 
 + **[Grok Deep Search](https://x.ai/news/grok-3) (March. 2025)
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ## Deep Research Agent (final):
 
